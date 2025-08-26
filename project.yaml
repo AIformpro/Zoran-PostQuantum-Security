@@ -1,0 +1,5 @@
+name: Zoran-PostQuantum-Security
+description: Mock post-quantum cryptography and Z5 protocol for Zoran aSiM
+license: MIT
+author: Frederic Tabary
+contact: tabary01@gmail.com

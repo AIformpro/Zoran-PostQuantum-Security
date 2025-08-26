@@ -1,0 +1,1 @@
+Zoran-PostQuantum-Security prépare l’IA à l’ère post-quantique. Implémentation mock de Kyber/Dilithium, protocole Z5 (compression + signature), audit log. Fournit une preuve exécutable de sécurité avancée, open-source, intégrée à l’écosystème Zoran aSiM.
